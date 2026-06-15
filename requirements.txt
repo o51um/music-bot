@@ -1,0 +1,5 @@
+pyTelegramBotAPI
+yt-dlp
+imageio-ffmpeg
+requests
+python-dotenv
